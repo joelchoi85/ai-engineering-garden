@@ -13,6 +13,8 @@ Codeit Sprint에서 공부한 내용을 **개념 단위로 쪼개** 다시 정�
 - [[딥러닝 MOC]] — 신경망·활성화함수·Optimizer·과적합·PyTorch
 - [[네트워크와 NLP MOC]] — CNN·RNN·LSTM·AutoEncoder·Seq2Seq·Attention·Transformer
 - [[컴퓨터 비전 MOC]] — 이미지처리·객체인식·Segmentation·이미지생성
+- [[LLM MOC]] — 토큰화·임베딩·LLM·프롬프트·파인튜닝·PEFT·RAG
+- [[배포와 서비스 MOC]] — 모델 저장·변환·양자화·FastAPI·Docker
 
 ## 학습법
 
