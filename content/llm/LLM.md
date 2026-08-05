@@ -8,7 +8,6 @@ aliases:
   - Large Language Model
 publish: true
 ---
-
 [[Transformer]] Decoder를 **아주 크게 키우고 아주 많은 텍스트로 사전학습한** 언어 모델. 하는 일 자체는 단순하다 — **다음 토큰 하나를 예측**한다. 그걸 반복하면 글이 나온다(자기회귀, autoregressive).
 
 ## 규모가 만든 질적 도약

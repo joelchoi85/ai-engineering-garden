@@ -48,7 +48,10 @@ import streamlit as st
 
 @st.cache_resource                              # 모델은 한 번만 로드!
 def load_model():
-    m = MyModel(); m.load_state_dict(torch.load("model.pt")); m.eval()
+    m = MyModel()
+    m.load_state_dict(torch.load("model.pt"))
+    m.eval()
+    
     return m
 
 model = load_model()

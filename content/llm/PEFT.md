@@ -9,7 +9,6 @@ aliases:
   - Parameter-Efficient Fine-Tuning
 publish: true
 ---
-
 **Parameter-Efficient Fine-Tuning** — 원본 [[LLM]] 가중치는 얼려두고 **아주 작은 추가 파라미터만 학습**하는 [[파인튜닝]] 계열. 7B 모델 전체 학습이 수십 GB를 먹는 문제를 정면으로 푼다.
 
 ## LoRA의 아이디어
