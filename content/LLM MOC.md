@@ -11,6 +11,8 @@ publish: true
 
 **계보**: [[Seq2Seq]] · [[Attention]] · [[Self-Attention]] · [[Transformer]] · [[GPT와 BERT]] → [[LLM]]
 
+**Transformer 부품**: [[Query Key Value]] · [[Multi-Head Attention]] · [[Cross-Attention]] · [[Feed-Forward Network]] · [[Layer Normalization]] · [[위치 인코딩]] · [[Causal Mask]]
+
 **LLM 다루기**: [[LLM]] · [[디코딩 전략]] · [[프롬프트 엔지니어링]] · [[할루시네이션]] · [[Hugging Face]]
 
 **모델 손보기**: [[전이 학습]] · [[파인튜닝]] · [[PEFT]] · [[양자화]]

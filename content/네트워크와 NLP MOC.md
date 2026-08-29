@@ -15,6 +15,8 @@ publish: true
 
 **텍스트 수치화**: [[토큰화]] · [[TF-IDF]] · [[Word2Vec]] · [[임베딩]]
 
-**NLP/LLM 계보**: [[임베딩]] · [[Seq2Seq]] · [[Context Vector]] · [[Teacher Forcing]] · [[BLEU]] · [[Attention]] · [[Query Key Value]] · [[Self-Attention]] · [[Causal Mask]] · [[Multi-Head Attention]] · [[위치 인코딩]] · [[Transformer]] · [[GPT와 BERT]]
+**NLP/LLM 계보**: [[임베딩]] · [[Seq2Seq]] · [[Context Vector]] · [[Teacher Forcing]] · [[BLEU]] · [[Attention]] · [[GPT와 BERT]]
+
+**Transformer 해부**: [[Transformer]] · [[Query Key Value]] · [[Self-Attention]] · [[Multi-Head Attention]] · [[Cross-Attention]] · [[Causal Mask]] · [[Feed-Forward Network]] · [[Layer Normalization]] · [[위치 인코딩]]
 
 > 한 줄기: Seq2Seq(병목) → Attention(골라보기) → Self-Attention → Transformer → LLM.
